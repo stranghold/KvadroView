@@ -111,3 +111,14 @@ snapshot_blob.bin
 DJI Thermal Analysis Tool 3/resources/app/node_modules/
 DJI Thermal Analysis Tool 3/*.bin
 
+# Исключение: архив с бинарными файлами МОЖНО добавлять в Git
+!DJI_Thermal_Tool_binaries.zip
+
+# DLL файлы из Electron (распакованные - не добавлять, только архив)
+DJI Thermal Analysis Tool 3/*.dll
+DJI Thermal Analysis Tool 3/**/*.dll
+
+# PAK файлы из Electron (распакованные - не добавлять, только архив)
+DJI Thermal Analysis Tool 3/locales/*.pak
+DJI Thermal Analysis Tool 3/**/*.pak
+
