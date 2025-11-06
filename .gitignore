@@ -1,0 +1,113 @@
+# Фотографии и изображения
+*.jpg
+*.jpeg
+*.JPG
+*.JPEG
+*.png
+*.PNG
+*.tiff
+*.TIFF
+*.tif
+*.TIF
+*.bmp
+*.BMP
+*.gif
+*.GIF
+*.raw
+*.RAW
+*.dng
+*.DNG
+
+# Папки с фотографиями
+DCIM/
+image/
+1_2/
+new/
+UMPSH_new_oblet/
+UMPSH31_10/
+analysis_segments/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Виртуальные окружения
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Логи
+*.log
+*.log.*
+
+# Временные файлы
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Специфичные файлы проекта
+*.spec
+*.pdf
+*.html
+*.csv
+*.json
+*.db
+*.sqlite
+*.sqlite3
+
+# Скомпилированные файлы
+*.exe
+*.dll
+*.pyd
+
+# Assets (кроме кода)
+assets/*.ico
+assets/*.png
+assets/*.jpg
+
+# Node modules (большие зависимости)
+node_modules/
+**/node_modules/
+
+# Большие бинарные файлы из Electron приложений
+*.bin
+v8_context_snapshot.bin
+snapshot_blob.bin
+
+# Electron приложения (можно оставить только код, но не бинарники)
+DJI Thermal Analysis Tool 3/resources/app/node_modules/
+DJI Thermal Analysis Tool 3/*.bin
+
